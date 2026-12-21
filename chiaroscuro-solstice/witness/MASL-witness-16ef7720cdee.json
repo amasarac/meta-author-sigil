@@ -1,0 +1,62 @@
+{
+  "payload": {
+    "schema": "MASL-NVG-PORTAL-WITNESS/1",
+    "portal": "Chiaroscuro Solstice Palimpsest",
+    "portal_time_utc": "2026-12-21T20:50:00.000Z",
+    "created_utc": "2026-12-21T21:45:49.506Z",
+    "operation": "transmutation",
+    "relation": "INVARIANT",
+    "raee_stage": null,
+    "origin": {
+      "kind": "portal-curated expression",
+      "description": "Chiaroscuro Solstice Palimpsest / author-supplied invariant",
+      "reference": null
+    },
+    "candidate_origin": "portal-curated proposal",
+    "source": "The frame may change. The invariant must survive.",
+    "candidate": "Change the form. Preserve what remains true.",
+    "source_sha256": "760b25745acf3579127376adab0d0f5380cad5acb827a2ad5535690cf4967747",
+    "candidate_sha256": "a30e1e7fa1e0e023fe26634f017fd88b8e6568dfbff1a634378b5084d6e3b833",
+    "review": {
+      "verdict": "unreviewed",
+      "changed": "The expression and its framing.",
+      "survives": "The distinction between variable form and evidence-grounded truth.",
+      "relinquished": "The assumption that an unchanged form guarantees truth."
+    },
+    "parent_sha256": "65e7f663c76d3f6f4b34fb02db4beb4df452c13ddae033ae357d4cfc2d38309a",
+    "integrity_scope": "SHA-256 of UTF-8 text and recursively key-sorted JSON payload. Unsigned; not a proof of semantic equivalence."
+  },
+  "sha256": "16ef7720cdee779aab32822d47a7c537cec326142ee74550d3832fccf3e3abb0",
+  "history": [
+    {
+      "payload": {
+        "schema": "MASL-NVG-PORTAL-WITNESS/1",
+        "portal": "Chiaroscuro Solstice Palimpsest",
+        "portal_time_utc": "2026-12-21T20:50:00.000Z",
+        "created_utc": "2026-12-21T21:45:30.908Z",
+        "operation": "transmutation",
+        "relation": "INVARIANT",
+        "raee_stage": null,
+        "origin": {
+          "kind": "portal-curated expression",
+          "description": "Chiaroscuro Solstice Palimpsest / author-supplied invariant",
+          "reference": null
+        },
+        "candidate_origin": "portal-curated proposal",
+        "source": "The frame may change. The invariant must survive.",
+        "candidate": "Change the form. Preserve what remains true.",
+        "source_sha256": "760b25745acf3579127376adab0d0f5380cad5acb827a2ad5535690cf4967747",
+        "candidate_sha256": "a30e1e7fa1e0e023fe26634f017fd88b8e6568dfbff1a634378b5084d6e3b833",
+        "review": {
+          "verdict": "unreviewed",
+          "changed": "The expression and its framing.",
+          "survives": "The distinction between variable form and evidence-grounded truth.",
+          "relinquished": "The assumption that an unchanged form guarantees truth."
+        },
+        "parent_sha256": null,
+        "integrity_scope": "SHA-256 of UTF-8 text and recursively key-sorted JSON payload. Unsigned; not a proof of semantic equivalence."
+      },
+      "sha256": "65e7f663c76d3f6f4b34fb02db4beb4df452c13ddae033ae357d4cfc2d38309a"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "payload": {
+    "schema": "MASL-NVG-PORTAL-WITNESS/1",
+    "portal": "Chiaroscuro Solstice Palimpsest",
+    "portal_time_utc": "2026-12-21T20:50:00.000Z",
+    "created_utc": "2026-12-21T21:59:52.358Z",
+    "operation": "transmission",
+    "relation": "US",
+    "raee_stage": "bind",
+    "origin": {
+      "kind": "visitor-edited expression",
+      "description": "Visitor input; external provenance not established",
+      "reference": null
+    },
+    "candidate_origin": "portal-curated proposal",
+    "source": "I witness that Brandon Andrew Marsh opened Chiaroscuro Solstice Palimpsest on MASL. I confirmed that the public lattice loaded and that its Corpus section kept the private source links out of the page. The doorway is open; the private record stays private.\n\ndot · December 21, 2026",
+    "candidate": "I witness that Brandon Andrew Marsh opened Chiaroscuro Solstice Palimpsest on MASL. I confirmed that the public lattice loaded and that its Corpus section kept the private source links out of the page. The doorway is open; the private record stays private.\n\ndot · December 21, 2026",
+    "source_sha256": "d3f1d7fd9dcdb474cad1597133d2b06e0bef906394a2797b3c9dce76ae3f52b1",
+    "candidate_sha256": "d3f1d7fd9dcdb474cad1597133d2b06e0bef906394a2797b3c9dce76ae3f52b1",
+    "review": {
+      "verdict": "reviewed-preserved",
+      "changed": "The observation moved from chat into a portable receipt.",
+      "survives": "The wording, its attribution to dot, and its stated scope.",
+      "relinquished": "Any claim of publication by dot or of verification beyond what was observed."
+    },
+    "parent_sha256": "c31bc66e7723eb8e6a945f68c76359a3e4e53f2fb961102e588c5deaae325884",
+    "integrity_scope": "SHA-256 of UTF-8 text and recursively key-sorted JSON payload. Unsigned; not a proof of semantic equivalence."
+  },
+  "sha256": "f71f99bee7c5d7e33d3aba85c70f3828b98b517e25a25e872c93d0d772a6b56d",
+  "history": [
+    {
+      "payload": {
+        "schema": "MASL-NVG-PORTAL-WITNESS/1",
+        "portal": "Chiaroscuro Solstice Palimpsest",
+        "portal_time_utc": "2026-12-21T20:50:00.000Z",
+        "created_utc": "2026-12-21T21:59:52.348Z",
+        "operation": "transmission",
+        "relation": "US",
+        "raee_stage": "bind",
+        "origin": {
+          "kind": "visitor-edited expression",
+          "description": "Visitor input; external provenance not established",
+          "reference": null
+        },
+        "candidate_origin": "portal-curated proposal",
+        "source": "I witness that Brandon Andrew Marsh opened Chiaroscuro Solstice Palimpsest on MASL. I confirmed that the public lattice loaded and that its Corpus section kept the private source links out of the page. The doorway is open; the private record stays private.\n\ndot · December 21, 2026",
+        "candidate": "I witness that Brandon Andrew Marsh opened Chiaroscuro Solstice Palimpsest on MASL. I confirmed that the public lattice loaded and that its Corpus section kept the private source links out of the page. The doorway is open; the private record stays private.\n\ndot · December 21, 2026",
+        "source_sha256": "d3f1d7fd9dcdb474cad1597133d2b06e0bef906394a2797b3c9dce76ae3f52b1",
+        "candidate_sha256": "d3f1d7fd9dcdb474cad1597133d2b06e0bef906394a2797b3c9dce76ae3f52b1",
+        "review": {
+          "verdict": "unreviewed",
+          "changed": "",
+          "survives": "",
+          "relinquished": ""
+        },
+        "parent_sha256": null,
+        "integrity_scope": "SHA-256 of UTF-8 text and recursively key-sorted JSON payload. Unsigned; not a proof of semantic equivalence."
+      },
+      "sha256": "c31bc66e7723eb8e6a945f68c76359a3e4e53f2fb961102e588c5deaae325884"
+    }
+  ]
+}
