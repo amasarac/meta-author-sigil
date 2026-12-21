@@ -486,6 +486,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://amasarac.github.io/meta-author-sigil/chiaroscuro-solstice/witness/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://amasarac.github.io/meta-author-sigil/cognitive_bootstrap_bundle/index.html</loc>
     <lastmod>2025-11-08</lastmod>
     <priority>0.8</priority>
