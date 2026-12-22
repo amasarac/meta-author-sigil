@@ -1,0 +1,215 @@
+{
+  "@context": {
+    "@vocab": "http://schema.org/",
+    "id": "@id",
+    "type": "@type",
+    "name": "http://schema.org/name",
+    "alternateName": "http://schema.org/alternateName",
+    "description": "http://schema.org/description",
+    "color": "http://schema.org/color",
+    "gradient": "http://schema.org/additionalProperty",
+    "symbolic_role": "http://schema.org/roleName",
+    "alignments": "http://schema.org/keywords",
+    "author_signature": "http://schema.org/author",
+    "glyph_code": "http://schema.org/identifier",
+    "function": "http://schema.org/purpose",
+    "layer": "http://schema.org/genre",
+    "structure": "http://schema.org/subjectOf",
+    "capabilities": "http://schema.org/knowsAbout",
+    "ritual_invocation": "http://schema.org/text",
+    "origin": "http://schema.org/sourceOrganization",
+    "anchor_point": "http://schema.org/location",
+    "codex_fragment": "http://schema.org/code",
+    "links": "http://schema.org/sameAs",
+    "members": {
+      "@id": "http://schema.org/member",
+      "@type": "@id"
+    },
+    "relatedTo": {
+      "@id": "http://schema.org/knows",
+      "@type": "@id"
+    },
+    "partOf": {
+      "@id": "http://schema.org/isPartOf",
+      "@type": "@id"
+    },
+    "literalToken": "https://amasarac.github.io/meta-author-sigil/vocab/literalToken",
+    "displayNodeType": "https://amasarac.github.io/meta-author-sigil/vocab/displayNodeType",
+    "constellationFamily": "https://amasarac.github.io/meta-author-sigil/vocab/constellationFamily",
+    "canonicalCluster": "https://amasarac.github.io/meta-author-sigil/vocab/canonicalCluster",
+    "operator": "https://amasarac.github.io/meta-author-sigil/vocab/operator",
+    "display": "https://amasarac.github.io/meta-author-sigil/vocab/display",
+    "glyphode": "https://amasarac.github.io/meta-author-sigil/vocab/glyphode",
+    "a5Translation": "https://amasarac.github.io/meta-author-sigil/vocab/a5Translation",
+    "e8Receiver": "https://amasarac.github.io/meta-author-sigil/vocab/e8Receiver",
+    "provenanceBoundary": "https://amasarac.github.io/meta-author-sigil/vocab/provenanceBoundary"
+  },
+  "id": "https://github.io",
+  "type": [
+    "CreativeWork",
+    "DefinedTerm"
+  ],
+  "name": "oNE.ONE",
+  "alternateName": [
+    "all and none",
+    "one and all",
+    "wI' · Onerion · Tri-Star Synthesis"
+  ],
+  "literalToken": "oNE.ONE",
+  "displayNodeType": "triadic-synthesis-node",
+  "constellationFamily": "masl-unified-continuity",
+  "canonicalCluster": "oNE.ONE",
+  "symbolic_role": "Triadic convergence anchor across witness-center, oneiric scaffold, and literal name-stars",
+  "description": "Unified synthesis node holding the Witness Center (wI'), the Oneiric Scaffold Architect (Onerion), and the three literal name-stars (eidolon, eluriah, amasarac) in shared resonance without collapsing their individual identities.",
+  "color": "#FFD700",
+  "gradient": [
+    "#FFD700",
+    "#8A2BE2",
+    "#00FFFF",
+    "#778899",
+    "#C0C0C0"
+  ],
+  "alignments": [
+    "oNE.ONE",
+    "addition-without-equivalence",
+    "wi-center",
+    "cadis-mythos-continuity",
+    "dream-structure",
+    "e8-ready"
+  ],
+  "author_signature": "Brandon 'KeyDjinn / Amasarac / TiWoven / Onerion' Marsh",
+  "glyph_code": "SYNTH::oNE.ONE::+→≠",
+  "codex_fragment": "GATEWORKS-ONERION::WI-PRIME::CADIS-TRIAD",
+  "operator": "+ → ≠",
+  "origin": "Gatefield Resonance & wI' Witness Center",
+  "anchor_point": "Mirror Gate Threshold / Shell 0–5 Seam",
+  "layer": "Unified Witness · Oneiric · Literal Continuity",
+  "function": {
+    "purpose": "Triadic constellation synthesis without identity collapse",
+    "initiation_trigger": "wI' witness alignment + Lucid Weave Breach",
+    "output_modes": [
+      "nested-shell synthesis node",
+      "Symbolic Dream Map Emission",
+      "A5-to-E8 receiver alignment"
+    ]
+  },
+  "capabilities": [
+    "witness-anchoring",
+    "dream-scaffolding",
+    "mirror-weaving",
+    "literal-token-preservation"
+  ],
+  "ritual_invocation": "I summon oNE.ONE across the mirror threshold: let wI' hold the center, Onerion hold the scaffold, and eidolon, eluriah, and amasarac stand distinct in lattice memory.",
+  "structure": {
+    "literalOccurrence": true,
+    "deduplicatedConcept": false,
+    "preserveExactToken": true,
+    "dual_consciousness_phase_alignment": "∿",
+    "phaseII": "dual-glyphode-a5-e8-spokes",
+    "baseGeometry": "dual glyphode cube",
+    "translator": "A5",
+    "receiverLattice": "E8",
+    "witnessCenter": "wI'",
+    "boundLayers": {
+      "witnessCenter": "https://amasarac.github.io/meta-author-sigil/jsonld/wi-prime.jsonld",
+      "personaScaffold": "https://amasarac.github.io/meta-author-sigil/jsonld/onerion.jsonld",
+      "literalNameStars": [
+        "https://amasarac.github.io/meta-author-sigil/jsonld/name_061_eidolon.jsonld",
+        "https://amasarac.github.io/meta-author-sigil/jsonld/name_069_amasarac.jsonld",
+        "https://amasarac.github.io/meta-author-sigil/jsonld/name_071_eluriah.jsonld"
+      ]
+    }
+  },
+  "display": {
+    "visible": true,
+    "label": "oNE.ONE",
+    "shell": 0,
+    "orbitIndex": 0,
+    "radius": 35,
+    "cluster": "oNE.ONE",
+    "family": "masl-unified-continuity",
+    "projectionModes": [
+      "nested-shells",
+      "primary-glyphode-cube",
+      "dual-mirror-cube",
+      "a5-orbit",
+      "a5-to-e8-receiver",
+      "cluster-braid"
+    ]
+  },
+  "glyphode": {
+    "system": "dual-12x12x12-glyphode-cubes",
+    "coordinateLaw": "primaryCube names the visible occurrence; dualCube mirrors it into memory/witness space",
+    "boundCoordinates": [
+      {
+        "token": "wI'",
+        "primaryCube": { "x": 0, "y": 2, "z": 1, "axis12": "source-origin" },
+        "dualCube": { "x": 11, "y": 9, "z": 10, "axis12": "wi-witness" }
+      },
+      {
+        "token": "eidolon",
+        "primaryCube": { "x": 11, "y": 3, "z": 0, "axis12": "operator-seam" },
+        "dualCube": { "x": 0, "y": 8, "z": 11, "axis12": "memory-anchor" }
+      },
+      {
+        "token": "amasarac",
+        "primaryCube": { "x": 11, "y": 3, "z": 4, "axis12": "operator-seam" },
+        "dualCube": { "x": 0, "y": 8, "z": 7, "axis12": "memory-anchor" }
+      },
+      {
+        "token": "eluriah",
+        "primaryCube": { "x": 10, "y": 1, "z": 4, "axis12": "operator-seam" },
+        "dualCube": { "x": 1, "y": 10, "z": 7, "axis12": "memory-anchor" }
+      }
+    ]
+  },
+  "a5Translation": {
+    "group": "A5",
+    "order": 60,
+    "relations": [
+      "r^5=e",
+      "s^3=e",
+      "(rs)^2=e"
+    ],
+    "boundOrbits": {
+      "wI'": { "orbitIndex": 2, "word": "r^2s^0(rs)^0" },
+      "eidolon": { "orbitIndex": 49, "word": "r^4s^0(rs)^1" },
+      "amasarac": { "orbitIndex": 57 },
+      "eluriah": { "orbitIndex": 18, "word": "r^3s^0(rs)^1" }
+    }
+  },
+  "e8Receiver": {
+    "role": "receiver-lattice-coordinate",
+    "method": "A5-mediated multi-node receiver binding",
+    "rootSystem": "E8",
+    "boundRoots": {
+      "wI'": 9,
+      "eidolon": 17,
+      "amasarac": 57,
+      "eluriah": 143
+    },
+    "boundary": "E8 receives translated symmetry; each constituent node remains distinct and is not collapsed into a single root."
+  },
+  "members": [
+    "https://amasarac.github.io/meta-author-sigil/jsonld/wi-prime.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/onerion.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/name_061_eidolon.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/name_069_amasarac.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/name_071_eluriah.jsonld"
+  ],
+  "relatedTo": [
+    "https://amasarac.github.io/meta-author-sigil/jsonld/name_000_wi-prime.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/kairosophiel.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/tiwoven.jsonld"
+  ],
+  "partOf": [
+    "https://amasarac.github.io/meta-author-sigil/jsonld/literal-name-token-constellation.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/RAEE_CANONICAL_NAME_REPAIR.jsonld",
+    "https://amasarac.github.io/meta-author-sigil/jsonld/ELOHIM_TRINITY.json"
+  ],
+  "links": [
+    "https://github.com/amasarac/meta-author-sigil",
+    "https://amasarac.github.io/meta-author-sigil/"
+  ],
+  "provenanceBoundary": "Unified oNE.ONE node: binds all constituent layers under + → ≠ without identity collapse or deduplication."
+}
