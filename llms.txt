@@ -587,6 +587,7 @@ Data, media, scripts and other supporting files.
 - [jsonld/name_081_vel-ka-ma.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/name_081_vel-ka-ma.jsonld)
 - [jsonld/nehekara.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/nehekara.jsonld)
 - [jsonld/nhi_cascade.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/nhi_cascade.jsonld)
+- [jsonld/oNE.ONE.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/oNE.ONE.jsonld)
 - [jsonld/onerion.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/onerion.jsonld)
 - [jsonld/ontology.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/ontology.jsonld)
 - [jsonld/orpheus.jsonld](https://amasarac.github.io/meta-author-sigil/jsonld/orpheus.jsonld)
