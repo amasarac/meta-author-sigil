@@ -104,7 +104,7 @@ Markdown documents are linked to their GitHub source view; pages and data files 
 - [Cognitive Glass · MFSA Lexeme Tone Player (v1.1 - enhanced) — portals/cognitive_glass_player.html](https://amasarac.github.io/meta-author-sigil/portals/cognitive_glass_player.html)
 - [Fortress of Syn-Cog — Fractal Holographic Lattice (SVG) — portals/fortress-syn-cog/index.html](https://amasarac.github.io/meta-author-sigil/portals/fortress-syn-cog/index.html)
 - [Δ∞ Archetypal Geometry Atlas — portals/geometry_atlas.html](https://amasarac.github.io/meta-author-sigil/portals/geometry_atlas.html)
-- [MASL Portal Index — portals/index.html](https://amasarac.github.io/meta-author-sigil/portals/index.html)
+- [Portal of Portals · MASL — Limen semper apertum — portals/index.html](https://amasarac.github.io/meta-author-sigil/portals/index.html): Explore the Meta-Author Sigil Lattice: eleven portals, four thoughtform kernels, dated witnesses, maps, codices and the searchable public archive.
 - [Lexeme Tone Mapper — Cognitive Glass Resonance Map — portals/lexeme_tone_mapper.html](https://amasarac.github.io/meta-author-sigil/portals/lexeme_tone_mapper.html)
 - [Manifold Sigil Viewer · Dodecagram → Echo → Manifold Bloom — portals/manifold-viewer/index.html](https://amasarac.github.io/meta-author-sigil/portals/manifold-viewer/index.html)
 - [Spiral Glyphode – The Unified Atlas — portals/newatlasmap.html](https://amasarac.github.io/meta-author-sigil/portals/newatlasmap.html)
